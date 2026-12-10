@@ -149,6 +149,8 @@ py app.py
 ```text
 LOCAL TRAINING ONLY: http://127.0.0.1:8000
 ```
+<img width="723" height="60" alt="image" src="https://github.com/user-attachments/assets/cf9ab066-86ac-445a-bd3c-4dc426055074" />
+
 
 Приложение будет доступно по локальному адресу `http://127.0.0.1:8000`.
 
@@ -175,6 +177,8 @@ py exploit.py
 ```text
 Both vulnerabilities reproduced.
 ```
+<img width="987" height="203" alt="image" src="https://github.com/user-attachments/assets/683d8e2f-1bca-44d8-b44b-e2632f14a685" />
+
 
 ### 5.4. Запуск исправленной версии
 
@@ -197,6 +201,8 @@ py verify_fixed.py
 ```text
 Both attack scenarios blocked. Authorized note retrieval still works.
 ```
+<img width="1088" height="130" alt="image" src="https://github.com/user-attachments/assets/02e9d49d-742f-4a18-bf38-716d6f808b90" />
+
 
 Это означает, что проверяемые сценарии атак заблокированы, а доступ пользователя к собственной записи сохранён.
 
